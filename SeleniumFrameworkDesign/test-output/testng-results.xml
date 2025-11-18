@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T23:51:48 IST" name="ErrorValidation" finished-at="2025-11-18T23:52:21 IST" duration-ms="33254">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.loginErrorValidation()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" name="loginErrorValidation" class="Vamshipula_01.Tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+    </groups>
+    <test started-at="2025-11-18T23:51:48 IST" name="ErrorValidationTests" finished-at="2025-11-18T23:52:21 IST" duration-ms="33254">
+      <class name="Vamshipula_01.Tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:51:48 IST" name="launchApplication" finished-at="2025-11-18T23:51:58 IST" duration-ms="10628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginErrorValidation()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:51:58 IST" name="loginErrorValidation" finished-at="2025-11-18T23:52:00 IST" duration-ms="1922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:52:00 IST" name="tearDown" finished-at="2025-11-18T23:52:00 IST" duration-ms="84" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:52:00 IST" name="launchApplication" finished-at="2025-11-18T23:52:13 IST" duration-ms="12375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:52:13 IST" name="productErrorValidation" finished-at="2025-11-18T23:52:21 IST" duration-ms="8143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Vamshipula_01.Tests.ErrorValidationsTest@41330d4f]" started-at="2025-11-18T23:52:21 IST" name="tearDown" finished-at="2025-11-18T23:52:21 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Vamshipula_01.Tests.ErrorValidationsTest -->
+    </test> <!-- ErrorValidationTests -->
+  </suite> <!-- ErrorValidation -->
+</testng-results>
